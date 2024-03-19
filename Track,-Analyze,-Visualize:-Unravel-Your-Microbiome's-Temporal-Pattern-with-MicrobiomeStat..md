@@ -1,5 +1,3 @@
-# Track, Analyze, Visualize: Unravel Your Microbiome's Temporal Pattern with MicrobiomeStat.
-
 ## **MicrobiomeStat:** Supporting Longitudinal Microbiome Analysis in R
 
 <figure><img src=".gitbook/assets/cover.png" alt=""><figcaption></figcaption></figure>
